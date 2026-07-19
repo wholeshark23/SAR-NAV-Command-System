@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>SAR-NAV</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="manifest" href="manifest.json">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>
+SAR-NAV
+</h1>
+
+<p>
+Offline Search & Rescue System
+</p>
+
+</header>
+
+
+
+<section class="status">
+
+<div>
+<h3>MODE</h3>
+<p id="mode">
+OFFLINE
+</p>
+</div>
+
+
+<div>
+<h3>GPS</h3>
+<p id="gps">
+READY
+</p>
+</div>
+
+
+<div>
+<h3>MISSION</h3>
+<p id="mission">
+NONE
+</p>
+</div>
+
+
+</section>
+
+
+
+<section class="menu">
+
+
+<button onclick="openMission()">
+MISSIONS
+</button>
+
+
+<button>
+MAP
+</button>
+
+
+<button>
+SEARCH GRID
+</button>
+
+
+<button>
+REPORTS
+</button>
+
+
+</section>
+
+
+
+<script src="js/storage.js"></script>
+
+<script src="js/missions.js"></script>
+
+<script src="js/app.js"></script>
+
+
+</body>
+
+</html>
